@@ -4,3 +4,4 @@
 - 2023-11-06: update contract compiler
 - 2023-11-06: add tests for the allowlist
 - 2023-11-07: fix nonce handling in mint
+- 2023-11-09: optimize tokenURI loop
