@@ -5,3 +5,4 @@
 - 2023-11-06: add tests for the allowlist
 - 2023-11-07: fix nonce handling in mint
 - 2023-11-09: optimize tokenURI loop
+- 2023-11-09: improve error handling in deploy script
