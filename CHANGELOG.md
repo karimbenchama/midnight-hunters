@@ -7,3 +7,4 @@
 - 2023-11-09: optimize tokenURI loop
 - 2023-11-09: improve error handling in deploy script
 - 2023-11-12: update README with setup instructions
+- 2023-11-13: wire up wallet connect
