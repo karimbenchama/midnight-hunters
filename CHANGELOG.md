@@ -8,3 +8,4 @@
 - 2023-11-09: improve error handling in deploy script
 - 2023-11-12: update README with setup instructions
 - 2023-11-13: wire up wallet connect
+- 2023-11-16: refactor contract for gas efficiency
