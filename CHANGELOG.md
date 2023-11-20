@@ -9,3 +9,4 @@
 - 2023-11-12: update README with setup instructions
 - 2023-11-13: wire up wallet connect
 - 2023-11-16: refactor contract for gas efficiency
+- 2023-11-20: add whitelist merkle verification
