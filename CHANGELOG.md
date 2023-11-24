@@ -11,3 +11,4 @@
 - 2023-11-16: refactor contract for gas efficiency
 - 2023-11-20: add whitelist merkle verification
 - 2023-11-20: add initial project scaffold
+- 2023-11-24: add collection config
